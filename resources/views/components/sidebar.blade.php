@@ -1,5 +1,5 @@
 <aside class="sidebar">
-    <div class="sidebar-brand">Inventaris</div>
+    <div class="sidebar-brand">Logicore</div>
 
     <div class="sidebar-user">
         {{ auth()->user()->name }}<br>
