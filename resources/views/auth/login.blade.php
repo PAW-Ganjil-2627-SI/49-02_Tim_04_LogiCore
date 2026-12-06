@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Login - Inventaris</title>
+    <title>Login - Logicore</title>
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
     <style>
         .login-wrap {
@@ -39,7 +39,7 @@
 <body>
     <div class="login-wrap">
         <div class="login-box">
-            <h1 class="login-brand">Inventaris</h1>
+            <h1 class="login-brand">Logicore</h1>
             <p class="login-sub">Silakan masuk untuk melanjutkan.</p>
 
             @if ($errors->any())
