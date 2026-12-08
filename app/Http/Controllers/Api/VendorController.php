@@ -10,7 +10,10 @@ class VendorController extends Controller
 {
     public function index()
     {
-        return response()->json(Vendor::all());
+        return response()->json([
+            'message' => 'Daftar vendor',
+            'data'    => Vendor::all(),
+        ]);
     }
 
     public function store(Request $request)
@@ -29,12 +32,18 @@ class VendorController extends Controller
             'status'          => 'required|in:0,1',
         ]);
 
-        return response()->json(Vendor::create($data), 201);
+        return response()->json([
+            'message' => 'Vendor berhasil ditambahkan',
+            'data'    => Vendor::create($data),
+        ], 201);
     }
 
     public function show(Vendor $vendor)
     {
-        return response()->json($vendor);
+        return response()->json([
+            'message' => 'Detail vendor',
+            'data'    => $vendor,
+        ]);
     }
 
     public function update(Request $request, Vendor $vendor)
@@ -55,13 +64,18 @@ class VendorController extends Controller
 
         $vendor->update($data);
 
-        return response()->json($vendor);
+        return response()->json([
+            'message' => 'Vendor berhasil diubah',
+            'data'    => $vendor,
+        ]);
     }
 
     public function destroy(Vendor $vendor)
     {
         $vendor->delete();
 
-        return response()->json(['message' => 'Vendor dihapus']);
+        return response()->json([
+            'message' => 'Vendor berhasil dihapus',
+        ]);
     }
 }
